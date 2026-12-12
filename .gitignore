@@ -1,0 +1,17 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+# Local database
+*.db
+*.sqlite
+*.sqlite3
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
